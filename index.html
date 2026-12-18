@@ -301,8 +301,8 @@
     .gallery { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; max-width: 1120px; margin: 0 auto; }
     .gallery figure { overflow: hidden; margin: 0; border: 1px solid rgba(116, 29, 23, .12); border-radius: 13px; background: var(--paper); box-shadow: 0 8px 22px rgba(57, 34, 20, .09); }
     .gallery button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
-    .gallery img { display: block; width: 100%; height: 240px; object-fit: cover; object-position: center; transition: transform .3s ease; }
-    .gallery button:hover img { transform: scale(1.035); }
+    .gallery img { display: block; width: 100%; height: 240px; object-fit: contain; object-position: center; background: var(--wine); transition: transform .3s ease; }
+    .gallery button:hover img { transform: scale(1.02); }
     .gallery figcaption { padding: 10px 12px; color: #59473e; font-size: .76rem; font-weight: 700; }
     .contact-section { color: white; background: var(--wine-dark); }
     .contact-section .section-heading h2 { color: white; }
@@ -490,16 +490,16 @@
         <p>Browse the menu cards and food photos. Tap any image to view it larger.</p>
       </div>
       <div class="gallery">
-        <figure><button type="button" aria-label="Enlarge restaurant menu cover"><img src="Assets/cover.png" alt="Patiaala House menu cover"></button><figcaption>Restaurant menu cover</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the rice and breads menu"><img src="Assets/menu-rice-breads.png" alt="Rice, biryani, Indian breads and kulchas menu"></button><figcaption>Rice, breads &amp; kulchas</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the mutton, fish and veg menu"><img src="Assets/menu-mutton-fish-veg.png" alt="Mutton and fish starters with vegetarian main course menu"></button><figcaption>Mutton, fish &amp; veg mains</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the menu overview"><img src="Assets/menu-overview.png" alt="Restaurant menu overview and food photography"></button><figcaption>Menu overview</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the momos and thali menu"><img src="Assets/menu-momos-thali.png" alt="Momos, side orders and thali menu"></button><figcaption>Momos, sides &amp; thali</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the desserts and drinks menu"><img src="Assets/menu-desserts-drinks.png" alt="Desserts, shakes and drinks menu"></button><figcaption>Desserts &amp; drinks</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the non-vegetarian main course menu"><img src="Assets/menu-nonveg-mains.png" alt="Chicken, mutton and fish main course menu"></button><figcaption>Non-veg main course</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the starters and Chinese menu"><img src="Assets/menu-starters-chinese.png" alt="Veg and non-veg starters, rice, noodles and Chinese menu"></button><figcaption>Starters &amp; Chinese</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the soups and appetizers menu"><img src="Assets/menu-soups-appetizers.png" alt="Soups, vegetarian appetizers and non-vegetarian appetizers menu"></button><figcaption>Soups &amp; appetizers</figcaption></figure>
-        <figure><button type="button" aria-label="Enlarge the kulcha, rice and bread menu"><img src="Assets/menu-kulcha-rice.png" alt="Kulchas, rice, biryani and tandoori breads menu"></button><figcaption>Kulchas, rice &amp; breads</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge restaurant menu cover"><img src="Assets/cover.png" alt="Patiaala House menu cover" loading="lazy" decoding="async"></button><figcaption>Restaurant menu cover</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the rice and breads menu"><img src="Assets/menu-rice-breads.png" alt="Rice, biryani, Indian breads and kulchas menu" loading="lazy" decoding="async"></button><figcaption>Rice, breads &amp; kulchas</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the mutton, fish and veg menu"><img src="Assets/menu-mutton-fish-veg.png" alt="Mutton and fish starters with vegetarian main course menu" loading="lazy" decoding="async"></button><figcaption>Mutton, fish &amp; veg mains</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the menu overview"><img src="Assets/menu-overview.png" alt="Restaurant menu overview and food photography" loading="lazy" decoding="async"></button><figcaption>Menu overview</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the momos and thali menu"><img src="Assets/menu-momos-thali.png" alt="Momos, side orders and thali menu" loading="lazy" decoding="async"></button><figcaption>Momos, sides &amp; thali</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the desserts and drinks menu"><img src="Assets/menu-desserts-drinks.png" alt="Desserts, shakes and drinks menu" loading="lazy" decoding="async"></button><figcaption>Desserts &amp; drinks</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the non-vegetarian main course menu"><img src="Assets/menu-nonveg-mains.png" alt="Chicken, mutton and fish main course menu" loading="lazy" decoding="async"></button><figcaption>Non-veg main course</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the starters and Chinese menu"><img src="Assets/menu-starters-chinese.png" alt="Veg and non-veg starters, rice, noodles and Chinese menu" loading="lazy" decoding="async"></button><figcaption>Starters &amp; Chinese</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the soups and appetizers menu"><img src="Assets/menu-soups-appetizers.png" alt="Soups, vegetarian appetizers and non-vegetarian appetizers menu" loading="lazy" decoding="async"></button><figcaption>Soups &amp; appetizers</figcaption></figure>
+        <figure><button type="button" aria-label="Enlarge the kulcha, rice and bread menu"><img src="Assets/menu-kulcha-rice.png" alt="Kulchas, rice, biryani and tandoori breads menu" loading="lazy" decoding="async"></button><figcaption>Kulchas, rice &amp; breads</figcaption></figure>
       </div>
     </section>
 
